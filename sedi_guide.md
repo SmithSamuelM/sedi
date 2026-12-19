@@ -3555,19 +3555,18 @@ BulkIssueAuthSchema = \
 
 ```python
 {
-  'v': 'ACDCCAACAAJSONAARp.',
+  'v': 'ACDCCAACAAJSONAAQ1.',
   't': 'acm',
-  'd': 'EI2XO-tbxXe-Mn_3T_RzQ3NSRaQEQT02_Fx9U2t2XbK5',
+  'd': 'EFO3Ffa2JzeL6b2zJjSu0lXZuf_h5xFQdnzgibl8Pstd',
   'u': '0AD8pnH7KUYXzNGzymcSLOTl',
   'i': 'EDB8gKNwzurf33pV2hsyGR9XFOmitDhc0LUzDamcU2JR',
   'rd': 'EIijkStRe0VZz5YmsUWKu3OLfylz_A9WyW7a68wGNpDY',
   's': 'EFcC48RyJKClqRrjRaIX3kiBTcmQOM0e2JiFoxv2EuJ2',
   'a': 
   {
-    'd': 'EG06TzUdrIfOtf1vWD8f-eelqN4q78SctljQMh_wPtaU',
+    'd': 'ECawi2iZYGlWUv6dAjR4dYEp-gwzYIaA1P4Q87D8CIha',
     'u': '0ABJfrDlquvjiGx-7LC9d9CX',
     'i': 'EKBCU6u_xObNhFc9uuz1VdntNt99xmB2fA5qz7Li-Sl-',
-    'rd': 'EO-IrCJvN9ItfxfScdTRZ-4WSkWRJsrfkG-L0XcCFzix',
     'index': '0',
     'aids': 
     [
@@ -3597,10 +3596,10 @@ BulkIssueAuthSchema = \
   },
   'r': 
   {
-    'd': 'EFPxq4WPl29szUqbrQIviOh_Ls_RlrYbp4L-fdQH0XrX', 'l': ''
+    'd': 'EFPxq4WPl29szUqbrQIviOh_Ls_RlrYbp4L-fdQH0XrX', 
+    'l': ''
   }
 }
-
 ```
 
 ## SEDI Bulk Updates and Anchoring Using SIT SMT and a Master Registry
